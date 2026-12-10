@@ -60,7 +60,3 @@ python -m unittest discover -s tests
 - As regras de validação são simples e genéricas.
 - O banco é local e não possui controle de usuários.
 - Não substitui uma ferramenta profissional de qualidade de dados.
-
-## Observação sobre a origem
-
-Este repositório contém uma reconstrução demonstrativa de um possível projeto integrador acadêmico. O código foi preparado agora para representar um protótipo de escopo inicial; não é um registro histórico de código produzido durante o período letivo.
